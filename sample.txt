@@ -1,0 +1,2 @@
+LexiScan is a small project to extract and summarize text. This sample document contains multiple sentences. The goal is to test upload, retrieval and summarization endpoints. You can replace this file with any .txt file. Good luck with your mini project!
+
